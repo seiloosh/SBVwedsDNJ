@@ -1,2 +1,0 @@
-# SBVwedsDNJ
-Temp
